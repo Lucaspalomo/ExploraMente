@@ -1,0 +1,34 @@
+{
+  "compilerOptions": {
+    // Define a versão do JavaScript que o TypeScript vai gerar
+    "target": "ESNext",
+
+    // Define o sistema de módulos que será usado (import/export)
+    "module": "ESNext",
+
+    // Habilita o JSX para React 17+ (novo modo de transformação JSX)
+    "jsx": "react-jsx",
+
+    // Ativa todas as verificações estritas do TypeScript
+    "strict": true,
+
+    // Como o TypeScript resolve módulos (arquivos importados)
+    "moduleResolution": "node",
+
+    // Permite importar módulos CommonJS (compatibilidade com npm)
+    "esModuleInterop": true,
+
+    // Garante que nomes de arquivos com maiúsculas/minúsculas sejam consistentes
+    "forceConsistentCasingInFileNames": true,
+
+    // Ignora checagem de tipos em arquivos de declaração de terceiros
+    "skipLibCheck": true,
+
+    // Permite usar **imports absolutos** a partir da pasta src
+    // Ex: import App from "app/App" em vez de "../../app/App"
+    "baseUrl": "./src"
+  },
+
+  // Inclui todos os arquivos TypeScript dentro da pasta src
+  "include": ["src"]
+}

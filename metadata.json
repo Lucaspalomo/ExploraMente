@@ -1,0 +1,6 @@
+
+{
+  "name": "QuantoriaX",
+  "description": "A high-end educational platform for interactive scientific simulations in Math, Physics, Astronomy, and Programming, featuring AI-driven tutoring.",
+  "requestFramePermissions": ["camera", "microphone"]
+}
